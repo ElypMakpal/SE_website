@@ -1,0 +1,29 @@
+%% Component diagram: static website structure (editable Mermaid source)
+flowchart LR
+    subgraph Hosting["InfinityFree (Apache, HTTPS)"]
+        HT[".htaccess\nHTTPS redirect, 404, headers"]
+        IDX["index.html\nsemantic sections"]
+        NF["404.html"]
+        CSS["css/style.css\nStrawberry Cream variables"]
+        subgraph JS["js/"]
+            I18N["i18n.js\nI18N { kk, ru, en }"]
+            MAIN["main.js\napplyLang, render*, menu,\nreveal, lightbox, feedback"]
+        end
+        IMG["images/\nprofile, latte, mountains"]
+        PDF["files/unsiz-un.pdf"]
+    end
+    GF["Google Fonts\n(Playfair Display, Inter)"]
+    FS["FormSubmit (AJAX)\nfeedback -> owner email"]
+    LS[("localStorage\nlanguage choice")]
+
+    IDX --> CSS
+    IDX --> I18N
+    IDX --> MAIN
+    MAIN --> I18N
+    MAIN --> IMG
+    MAIN --> LS
+    MAIN --> FS
+    IDX --> GF
+    NF --> I18N
+    HT --> NF
+    IDX --> PDF

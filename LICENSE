@@ -1,0 +1,27 @@
+MIT License (source code)
+
+Copyright (c) 2026 Elyp Makpal Dosankyzy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the SOURCE CODE in this repository (HTML, CSS and JavaScript files), to deal
+in the code without restriction, including without limitation the rights to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+code, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the code.
+
+THE CODE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM THE CODE OR ITS USE.
+
+-------------------------------------------------------------------------------
+CONTENT (not covered by the MIT license)
+- Texts and photos (images/*) © 2026 Elyp Makpal Dosankyzy. All rights reserved.
+- files/unsiz-un.pdf © 2026 the «Үнсіз үн» student team (KBTU). Published only
+  with the team's permission; remove the file if permission is withdrawn.
+- Fonts: Playfair Display and Inter, loaded from Google Fonts, SIL Open Font
+  License 1.1.
+- Icons: simple inline SVG drawn for this project.

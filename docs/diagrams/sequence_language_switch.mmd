@@ -1,0 +1,20 @@
+%% Sequence diagram: visitor switches language (editable Mermaid source)
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (index.html)
+    participant M as main.js
+    participant D as i18n.js (I18N data)
+    participant S as localStorage
+
+    V->>B: Opens https://<site>/?lang=ru
+    B->>M: DOMContentLoaded
+    M->>M: initialLang(): URL ?lang -> localStorage -> default "kk"
+    M->>S: getItem("makpal-lang")
+    M->>D: read I18N["ru"]
+    M->>B: fill [data-i18n] texts, set <html lang="ru">, title, meta
+    M->>B: render courses, projects, hobbies, journey
+    V->>B: Clicks "EN"
+    B->>M: click handler -> applyLang("en")
+    M->>D: read I18N["en"]
+    M->>B: update all texts, aria-pressed, ?lang=en (no page reload, same scroll position)
+    M->>S: setItem("makpal-lang", "en")
