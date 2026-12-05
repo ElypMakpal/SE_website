@@ -1,0 +1,104 @@
+{
+  "browser": "Chromium (Playwright)",
+  "date": "2026-12-05 23:33",
+  "results": [
+    {
+      "id": "TC-01",
+      "name": "Navigation links reach every section",
+      "ac": "AC-01",
+      "result": "PASS",
+      "evidence": "6/6 menu links have targets; #projects top after click = 122px"
+    },
+    {
+      "id": "TC-02",
+      "name": "KZ/RU/EN switching updates text, lang attribute and title",
+      "ac": "AC-02",
+      "result": "PASS",
+      "evidence": "ru: 'Обо мне'; en: 'About me'; kk: 'Мен туралы'"
+    },
+    {
+      "id": "TC-03",
+      "name": "Every text key exists in all three languages",
+      "ac": "AC-03",
+      "result": "PASS",
+      "evidence": "kk=ru structure: True, kk=en structure: True"
+    },
+    {
+      "id": "TC-04",
+      "name": "Language choice is remembered and ?lang= works",
+      "ac": "AC-02",
+      "result": "PASS",
+      "evidence": "after reload: en; ?lang=ru -> ru"
+    },
+    {
+      "id": "TC-05",
+      "name": "Mobile 360px: no horizontal scroll, menu opens/closes (also Esc)",
+      "ac": "AC-04",
+      "result": "PASS",
+      "evidence": "no overflow=True, toggle=True, open=True, Esc closes=True"
+    },
+    {
+      "id": "TC-06",
+      "name": "Tablet 768px and desktop 1280px layouts without overflow",
+      "ac": "AC-04",
+      "result": "PASS",
+      "evidence": "768px ok=True, 1280px ok=True"
+    },
+    {
+      "id": "TC-07",
+      "name": "All photos load and have alt text",
+      "ac": "AC-05",
+      "result": "PASS",
+      "evidence": "10/10 loaded, 10/10 with alt"
+    },
+    {
+      "id": "TC-08",
+      "name": "Links: internal anchors resolve, external links safe, PDF available",
+      "ac": "AC-06",
+      "result": "PASS",
+      "evidence": "anchors ok=True; 5 external links with noopener; PDF HTTP 200"
+    },
+    {
+      "id": "TC-09",
+      "name": "Feedback form validates input (3 languages) and confirms sending",
+      "ac": "AC-07",
+      "result": "PASS",
+      "evidence": "KZ errors shown; RU error='Выберите оценку с помощью эмодзи.'; status='Спасибо! Ваш отзыв отправлен 💌' (FormSubmit mocked)"
+    },
+    {
+      "id": "TC-10",
+      "name": "Accessibility basics: one h1, lang, skip link, named buttons, aria-pressed",
+      "ac": "AC-05",
+      "result": "PASS",
+      "evidence": "{\"h1\": 1, \"lang\": \"ru\", \"skip\": true, \"pressed\": true, \"unnamedButtons\": 0, \"title\": true}"
+    },
+    {
+      "id": "TC-11",
+      "name": "Keyboard: first Tab = skip link, Enter opens a semester",
+      "ac": "AC-05",
+      "result": "PASS",
+      "evidence": "first focus='skip-link', semester opened=True"
+    },
+    {
+      "id": "TC-12",
+      "name": "Error handling: translated 404 page, broken image is hidden",
+      "ac": "AC-08",
+      "result": "PASS",
+      "evidence": "404 KZ='Бет табылмады', EN='Page not found', missing photo hidden=True"
+    },
+    {
+      "id": "TC-13",
+      "name": "Journey route shows the selected city",
+      "ac": "AC-09",
+      "result": "PASS",
+      "evidence": "after click: '🌊 Ақтау'"
+    },
+    {
+      "id": "TC-14",
+      "name": "No JavaScript errors in the console",
+      "ac": "NFR-07",
+      "result": "PASS",
+      "evidence": "0 errors"
+    }
+  ]
+}
