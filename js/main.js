@@ -133,8 +133,11 @@
         p.links.forEach(function (link) {
           var a = el("a", null, link.label + " ↗");
           a.href = link.url;
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
+          if (/^https?:/.test(link.url)) {
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.appendChild(el("span", "sr-only", " " + t("a11y.newTab")));
+          }
           links.appendChild(a);
         });
         card.appendChild(links);

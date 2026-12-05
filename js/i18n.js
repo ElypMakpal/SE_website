@@ -44,7 +44,6 @@ const I18N = {
     },
     journey: {
       title: "Менің жолым: Ақтау → Атырау → Алматы",
-      hint: "Қаланы басыңыз — сол қалада не істегенім шығады.",
       mapLabel: "Менің жолым: Ақтау, Атырау және Алматы",
       cities: [
         {
@@ -344,8 +343,6 @@ const I18N = {
       privacy: "Бұл сайтта тек өзім жариялауды жөн көрген ақпарат қана бар. Сайт бақылау cookie файлдарын пайдаланбайды; тек сіз өзіңіз жіберген баға мен пікір менің поштама келеді."
     },
     feedback: {
-      title: "Сайтты бағалаңыз",
-      text: "Сайт ұнады ма? Эмодзи таңдап, пікіріңізді қалдырыңыз — ол маған поштамен келеді.",
       ratingLabel: "Бағаңыз",
       r1: "Мүлдем ұнамады", r2: "Ұнамады", r3: "Жаман емес", r4: "Ұнады", r5: "Өте ұнады",
       nameLabel: "Атыңыз (міндетті емес)",
@@ -359,6 +356,7 @@ const I18N = {
       errMessage: "Пікір жазыңыз (кемінде 3 таңба).",
       note: "Баға мен пікір FormSubmit сервисі арқылы менің поштама жіберіледі. Өтінемін, жеке деректеріңізді жазбаңыз."
     },
+    a11y: { newTab: "(жаңа қойындыда ашылады)" },
     footer: { name: "Элып Мақпал Досанқызы", built: "ҚБТУ, Software Engineering пәні бойынша жоба" },
     notFound: {
       title: "Бет табылмады — Элып Мақпал",
@@ -411,7 +409,6 @@ const I18N = {
     },
     journey: {
       title: "Мой путь: Актау → Атырау → Алматы",
-      hint: "Нажмите на город — появится, что я там делала.",
       mapLabel: "Мой путь: Актау, Атырау и Алматы",
       cities: [
         {
@@ -711,8 +708,6 @@ const I18N = {
       privacy: "На этом сайте только та информация, которой я решила поделиться публично. Сайт не использует отслеживающие cookie; мне на почту приходят только оценка и отзыв, которые вы отправили сами."
     },
     feedback: {
-      title: "Оцените сайт",
-      text: "Понравился сайт? Выберите эмодзи и оставьте отзыв — он придёт мне на почту.",
       ratingLabel: "Ваша оценка",
       r1: "Совсем не понравилось", r2: "Не понравилось", r3: "Неплохо", r4: "Понравилось", r5: "Очень понравилось",
       nameLabel: "Ваше имя (необязательно)",
@@ -726,6 +721,7 @@ const I18N = {
       errMessage: "Напишите отзыв (минимум 3 символа).",
       note: "Оценка и отзыв отправляются мне на почту через сервис FormSubmit. Пожалуйста, не указывайте личные данные."
     },
+    a11y: { newTab: "(откроется в новой вкладке)" },
     footer: { name: "Элып Макпал Досановна", built: "Проект по курсу Software Engineering в КБТУ" },
     notFound: {
       title: "Страница не найдена — Элып Мақпал",
@@ -778,7 +774,6 @@ const I18N = {
     },
     journey: {
       title: "My journey: Aktau → Atyrau → Almaty",
-      hint: "Click a city to see what I did there.",
       mapLabel: "My journey: Aktau, Atyrau and Almaty",
       cities: [
         {
@@ -1078,8 +1073,6 @@ const I18N = {
       privacy: "This site contains only information I chose to share publicly. It does not use tracking cookies; only the rating and comment you choose to send reach my email."
     },
     feedback: {
-      title: "Rate this website",
-      text: "Did you like the site? Pick an emoji and leave a comment — it will come to my email.",
       ratingLabel: "Your rating",
       r1: "Didn't like it at all", r2: "Didn't like it", r3: "Not bad", r4: "Liked it", r5: "Loved it",
       nameLabel: "Your name (optional)",
@@ -1093,6 +1086,7 @@ const I18N = {
       errMessage: "Please write a comment (at least 3 characters).",
       note: "Your rating and comment are sent to my email via the FormSubmit service. Please do not include personal data."
     },
+    a11y: { newTab: "(opens in a new tab)" },
     footer: { name: "Elyp Makpal Dosankyzy", built: "A Software Engineering course project at KBTU" },
     notFound: {
       title: "Page not found — Elyp Makpal",

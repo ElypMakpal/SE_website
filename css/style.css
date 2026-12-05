@@ -127,7 +127,6 @@ main:focus { outline: none; }
 .section { padding-top: 56px; padding-bottom: 56px; border-top: 1px solid var(--line); }
 .section-title { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 20px; }
 .section-text { max-width: 760px; color: var(--text-muted); }
-.group-title { font-size: 1.25rem; margin: 32px 0 14px; }
 
 /* Grids */
 .grid-2, .grid-3, .grid-4 { display: grid; gap: 16px; }
@@ -168,12 +167,6 @@ main:focus { outline: none; }
 .timeline-years { display: block; font-size: .85rem; font-weight: 600; color: var(--accent); }
 .timeline p { margin: 4px 0 0; color: var(--text-muted); }
 
-/* Chips */
-.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
-.chip {
-  padding: 6px 14px; border-radius: 999px; font-size: .9rem;
-  background: var(--strawberry-light); border: 1px solid var(--strawberry-cream);
-}
 
 /* Hobbies + galleries */
 .hobby-block { margin-bottom: 40px; }
