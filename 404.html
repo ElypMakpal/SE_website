@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Бет табылмады — Макпал</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/" aria-label="EMD — Elyp Makpal Dosankyzy">E<span class="logo-m">M</span>D<span class="dot">.</span></a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="kk" lang="kk">KZ</button>
+        <button type="button" data-lang="ru" lang="ru">RU</button>
+        <button type="button" data-lang="en" lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="not-found">
+    <p class="code" aria-hidden="true">404</p>
+    <h1 id="nf-heading">Бет табылмады</h1>
+    <p class="muted" id="nf-text">Сіз іздеген бет жоқ немесе басқа жерге көшірілген.</p>
+    <a class="btn btn-primary" id="nf-button" href="/">Басты бетке оралу</a>
+  </main>
+
+  <script src="/js/i18n.js"></script>
+  <script>
+    (function () {
+      var LANGS = ["kk", "ru", "en"];
+      var lang = "kk";
+      try { var saved = localStorage.getItem("makpal-lang"); if (LANGS.indexOf(saved) !== -1) lang = saved; } catch (e) {}
+
+      function apply(l) {
+        var nf = I18N[l].notFound;
+        document.documentElement.lang = l;
+        document.title = nf.title;
+        document.getElementById("nf-heading").textContent = nf.heading;
+        document.getElementById("nf-text").textContent = nf.text;
+        var btn = document.getElementById("nf-button");
+        btn.textContent = nf.button;
+        btn.href = "/?lang=" + l;
+        document.querySelectorAll(".lang-switch button").forEach(function (b) {
+          b.setAttribute("aria-pressed", b.getAttribute("data-lang") === l ? "true" : "false");
+        });
+        try { localStorage.setItem("makpal-lang", l); } catch (e) {}
+      }
+
+      document.querySelectorAll(".lang-switch button").forEach(function (b) {
+        b.addEventListener("click", function () { apply(b.getAttribute("data-lang")); });
+      });
+      if (typeof I18N !== "undefined") apply(lang);
+    })();
+  </script>
+</body>
+</html>
